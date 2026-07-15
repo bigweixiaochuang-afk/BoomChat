@@ -1,0 +1,13 @@
+[build]
+    command = "npm install"
+    functions = "functions/"
+
+[[redirects]]
+    from = "/*"
+    to = "/index.html"
+    status = 200
+
+[[redirects]]
+    from = "/socket.io/*"
+    to = "https://your-server-url.com/socket.io/:splat"
+    status = 200

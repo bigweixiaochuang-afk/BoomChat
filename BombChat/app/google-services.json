@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "117258143259",
+    "project_id": "boomchat-34468",
+    "storage_bucket": "boomchat-34468.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117258143259:android:d30cd03c66bafa16955abe",
+        "android_client_info": {
+          "package_name": "Com.BoomChat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARPNN8dsaK9L3BaTuVQm44lrajjAHuWCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

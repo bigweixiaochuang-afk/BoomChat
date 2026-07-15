@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>炸弹聊天</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <h1>💣 炸弹聊天</h1>
+            <div class="user-id">
+                <span class="label">我的ID:</span>
+                <span id="myId" class="id-value"></span>
+                <button id="copyBtn" class="copy-btn">复制</button>
+            </div>
+        </header>
+
+        <div class="add-contact">
+            <input type="text" id="contactIdInput" placeholder="输入对方ID添加联系人">
+            <button id="addContactBtn">添加</button>
+        </div>
+
+        <div class="contact-list" id="contactList">
+            <div class="contact-item">
+                <div class="avatar">👤</div>
+                <div class="info">
+                    <div class="name">暂无联系人</div>
+                    <div class="last-msg">添加ID开始聊天</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                <span id="currentContactName">测试用户</span>
+            </div>
+            
+            <div class="message-list" id="messageList">
+                <div class="welcome-msg">
+                    <p>欢迎使用炸弹聊天！</p>
+                    <p>给对方发送文字消息，或者点击下方的红色炸弹按钮发送炸弹！</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="输入消息...">
+                <button id="sendBtn">发送</button>
+            </div>
+
+            <div class="bomb-area">
+                <button id="bombBtn" class="bomb-btn">
+                    <span class="bomb-icon">💣</span>
+                    <span class="bomb-text">发送炸弹</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="bombOverlay" class="bomb-overlay hidden">
+            <div class="bomb-animation">
+                <div class="bomb">💣</div>
+                <div class="explosion">💥</div>
+            </div>
+            <div class="bomb-text">BOOM!</div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
